@@ -6,9 +6,9 @@ RaspberryPi OS Buster (32bit版) にてビルド、確認しています。
 ### バイナリ対応
 下表は動作確認状況です。実際の環境で動作するか参考にしてください。
 
-| モデル                     | Zero | Zero | 3B   | 3B   | 4B   | 4B   |
+| RaspberryPi モデル→         | Zero | Zero | 3B   | 3B   | 4B   | 4B   |
 | -------------------------- | ---- | ---- | ---- | ---- | ---- | ---- |
-|                            | CON  | X11  | 公７ | X11  | CON  | X11  |
+| ↓ファイル名 / 環境→                | CON  | X11  | 公７ | X11  | CON  | X11  |
 | `TWELITE_Stage_fb.run`     | ✕    | ✕    | 〇   | ✕    | △    | ✕    |
 | `TWELITE_Stage_X11.run`    | ✕    | ✕    | ✕    | 〇   | ✕    | 〇   |
 | `TWELITE_Stage_fb_v6.run`  | 〇   | ✕    | 〇   | ✕    | △    | ✕    |
