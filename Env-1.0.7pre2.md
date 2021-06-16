@@ -1,4 +1,4 @@
-##  動作確認状況 [1.0.7pre2](releases/tag/1.0.7pre2)
+##  動作確認状況 [1.0.7pre2](https://github.com/monowireless/TWELITE_Stage_BIN_RasPi/releases/tag/1.0.7pre2)
 
 ### OS
 RaspberryPi OS Buster (32bit版) にてビルド、確認しています。
